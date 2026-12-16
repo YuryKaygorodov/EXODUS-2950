@@ -1,0 +1,6 @@
+{
+  "name": "EXODUS 2950",
+  "description": "Хард-сайфай симулятор автономной релятивистской космической экспедиции из Солнечной системы 2950 года.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
